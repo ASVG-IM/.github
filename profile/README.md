@@ -1,5 +1,5 @@
 ## Amalie Skram IM Linjen
-vi skriver kule ting
+Dette er en organisasjon som skal samle oss som går eller har gått på IM linjen på Amalie Skram Vgs. Ingen arbeid er planlagt her, og idéen var egentlig bare å ha et sted hvor du kan se hvem andre som går på IM
 <!--
 
 **Here are some ideas to get you started:**
